@@ -1,4 +1,4 @@
-# Breast Cancer Diagnosis Prediction (DLBDSME01 – Model Engineering)
+# Breast Cancer Diagnosis Prediction
 
 An interpretable machine learning solution to classify breast tumor fine needle aspirates (FNA) as **benign (B)** or **malignant (M)**, structured strictly according to the **CRISP-DM** methodology.
 
